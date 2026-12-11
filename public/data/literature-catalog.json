@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "umbria_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento territoriale esplicito all'Umbria (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
+  "selection_note": "Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento territoriale esplicito all'Umbria (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali. Aggiornamento 2026-12-11: PMID 43106727 (Massacci FR et al., CC BY 4.0) entra solo come conteggio di isolati. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata.",
   "records": [
     {
       "id": "pubmed_42931185",
@@ -14,6 +14,18 @@
       "pmid": "42931185",
       "doi": "10.3390/pathogens15101033",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42931185/"
+    },
+    {
+      "id": "pubmed_43106727",
+      "year": 2026,
+      "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+      "authors": "Massacci FR et al.",
+      "journal": "Transbound Emerg Dis",
+      "scope": "veterinary_amr",
+      "geographic_link": "Umbria (Streptococcus suis sierotipo 9 da suini con streptococcosi: 10 isolati, 2019-2024, di cui 6 ST123). Scala: regione. Conteggio di isolati, non un tasso né una prevalenza di resistenza regionale. I tassi di resistenza del paper sono nazionali (Italia vs Spagna) e non sono disaggregati per regione italiana. La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability: 10 dei 164 BioSample citati hanno geo_loc_name Umbria (nella lista di accession 83 isolati italiani e 81 spagnoli; il testo dichiara 85 isolati italiani e 81 spagnoli). 14 isolati italiani non hanno regione dichiarata.",
+      "pmid": "43106727",
+      "doi": "10.1155/tbed/1408627",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43106727/"
     },
     {
       "id": "pubmed_40269796",
