@@ -24,6 +24,7 @@ for r in rows:
     link = f"{r['place']}. Scala: {SCALE[r['scale']]}."
     if r.get("fulltext_check","").startswith("Testo integrale"):
         link += " Luogo verificato sul testo integrale."
+    # Nota metodologica specifica dello studio (opzionale). Non sostituisce la scala.
     note = (r.get("geographic_note") or "").strip()
     if note:
         link += " " + note
@@ -40,6 +41,10 @@ out = {"schema_version": "1.0", "edition": "umbria_amr_atlas",
                           "dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola "
                           "resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una "
                           "revisione sistematica e gli studi locali non sono trasformati in stime regionali. "
+                          "Aggiornamento 2026-12-11: PMID 43106727 (Massacci FR et al., CC BY 4.0) entra solo come "
+                          "conteggio di isolati. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). "
+                          "La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella "
+                          "Data Availability; 14 isolati italiani non hanno regione dichiarata. "
                           "Aggiornamento 2026-12-20: PMID 43177611 (Primavilla S et al., Foods, CC BY) entra come "
                           "studio alimentare a scala regionale. I numeri pubblicati sono aggregati Umbria+Marche "
                           "e non sono tassi della sola Umbria."),
