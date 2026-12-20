@@ -3490,5 +3490,24 @@
   "fulltext_check": "",
   "pmid_verified": "si",
   "doi_verified": "si"
+ },
+ {
+  "pmid": "43106727",
+  "doi": "10.1155/tbed/1408627",
+  "year": "2026",
+  "first_author": "Massacci",
+  "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+  "sector": "veterinaria_amr",
+  "scale": "regione",
+  "place": "Umbria (Streptococcus suis sierotipo 9 da suini con streptococcosi: 10 isolati, 2019-2024, di cui 6 ST123)",
+  "province": "(regione)",
+  "facility": "",
+  "geo_key": "reg",
+  "decision": "include",
+  "reason": "Licenza CC BY 4.0. Incluso solo come conteggio di isolati umbri da geo_loc_name dei BioSample citati, non come tasso di resistenza regionale. L'afferenza IZSUM non è la provenienza.",
+  "fulltext_check": "Letto il testo integrale Europe PMC/PMC (PMC13816417, CC BY 4.0): il testo dà 85 isolati italiani (2002-2024) e 81 spagnoli (2017-2023), con tassi di resistenza aggregati Italia vs Spagna e senza regioni italiane. Conteggio umbro verificato l'11 dicembre 2026 sui 164 BioSample citati in Data Availability (PRJNA717238, PRJNA962302, PRJNA604689): 10 con geo_loc_name Italy: Umbria, collection_date 2019-2024, 6 ST123. 14 BioSample italiani hanno geo_loc_name Italy: unknown.",
+  "geographic_note": "Conteggio di isolati, non un tasso né una prevalenza di resistenza regionale. I tassi di resistenza del paper sono nazionali (Italia vs Spagna) e non sono disaggregati per regione italiana. La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability: 10 dei 164 BioSample citati hanno geo_loc_name Umbria (nella lista di accession 83 isolati italiani e 81 spagnoli; il testo dichiara 85 isolati italiani e 81 spagnoli). 14 isolati italiani non hanno regione dichiarata.",
+  "pmid_verified": "si",
+  "doi_verified": "si (PubMed esummary 2026-12-11)"
  }
 ]

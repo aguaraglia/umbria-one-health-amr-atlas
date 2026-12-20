@@ -4,6 +4,7 @@
 Input: raw/curation/rows.json (curated decisions, 2026-11-20) and
 raw/esummary_included.json (PubMed esummary for author initials and journal).
 Only rows with decision == "include" enter the catalog.
+An optional geographic_note on a row is appended to geographic_link.
 """
 import json
 from pathlib import Path
@@ -23,6 +24,10 @@ for r in rows:
     link = f"{r['place']}. Scala: {SCALE[r['scale']]}."
     if r.get("fulltext_check","").startswith("Testo integrale"):
         link += " Luogo verificato sul testo integrale."
+    # Nota metodologica specifica dello studio (opzionale). Non sostituisce la scala.
+    note = (r.get("geographic_note") or "").strip()
+    if note:
+        link += " " + note
     records.append({
         "id": f"pubmed_{r['pmid']}", "year": int(r["year"]), "title": r["title"],
         "authors": f"{s['sortfirstauthor']} et al." if len(s.get("authors", [])) > 1 else s["sortfirstauthor"],
@@ -35,7 +40,11 @@ out = {"schema_version": "1.0", "edition": "umbria_amr_atlas",
                           "territoriale esplicito all'Umbria (titolo/abstract, o testo integrale open access per i casi "
                           "dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola "
                           "resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una "
-                          "revisione sistematica e gli studi locali non sono trasformati in stime regionali."),
+                          "revisione sistematica e gli studi locali non sono trasformati in stime regionali. "
+                          "Aggiornamento 2026-12-11: PMID 43106727 (Massacci FR et al., CC BY 4.0) entra solo come "
+                          "conteggio di isolati. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). "
+                          "La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella "
+                          "Data Availability; 14 isolati italiani non hanno regione dichiarata."),
        "records": records}
 (ROOT / "public/data/literature-catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 print(len(records))
