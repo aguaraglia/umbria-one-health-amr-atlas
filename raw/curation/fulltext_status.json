@@ -270,5 +270,14 @@
   "how": "EPMC PMC12345454",
   "n": 0,
   "snips": []
+ },
+ "43177611": {
+  "how": "EPMC PMC13858820",
+  "n": 3,
+  "snips": [
+   "This study evaluated a collection of staphylococcal isolates obtained from food handlers' hands and kitchen surfaces during routine control and food-safety monitoring activities conducted in collective catering facilities for vulnerable users across central Italy (Umbria and Marche regions) between 2021 and 2025.",
+   "A total of 268 Staphylococcus isolates were included in the study: 197 from food handlers' hands and 71 from surfaces (50 food-contact and 21 non-food-contact surfaces).",
+   "Overall, 70.1% of isolates were resistant to at least one antibiotic and 10.1% were multidrug-resistant. Reduced susceptibility was observed in 34.7% of isolates for BC and 20.5% for CH, while 44.4% carried at least one biocide-tolerance gene."
+  ]
  }
 }

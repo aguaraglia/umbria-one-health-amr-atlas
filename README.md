@@ -7,7 +7,7 @@ base delle edizioni Toscana e Piemonte.
 
 La letteratura pubblicata con collegamento territoriale esplicito all'Umbria
 è concentrata su Perugia (AO Santa Maria della Misericordia) e su Terni
-(AO Santa Maria). Ne restano 19 inclusi (20 novembre 2026): 10 a scala
+(AO Santa Maria). Ne restano 20 inclusi (20 dicembre 2026): 11 a scala
 regionale, 7 di struttura, 1 sul comune di Perugia e 1 sulla provincia di
 Perugia.
 
@@ -34,7 +34,7 @@ contorno regionale):
 
 - AMR umana: 2 elementi, 7 studi (AO Perugia e AO Terni);
 - AMR veterinaria: 2 elementi, 6 studi (regione; provincia di Perugia);
-- AMR alimentare: 1 elemento (regione), 3 studi;
+- AMR alimentare: 1 elemento (regione), 4 studi;
 - AMR ambientale: nessun elemento;
 - AMR nella fauna selvatica: 2 elementi, 2 studi (comune di Perugia; regione);
 - studi a scala regionale: 1 elemento, 1 studio umano.
@@ -49,7 +49,7 @@ Regione Umbria, AO Terni, IZSUM e il PDF OsMed sono esclusi: vedi
 `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (19).
+`public/data/literature-catalog.json` (20).
 
 ## Pagine
 

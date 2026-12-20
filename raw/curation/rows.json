@@ -342,6 +342,25 @@
   "doi_verified": "si (Crossref 1.00)"
  },
  {
+  "pmid": "43177611",
+  "doi": "10.3390/foods15234327",
+  "year": "2026",
+  "first_author": "Primavilla",
+  "title": "Co-Occurrence of Antibiotic Resistance and Antiseptic Tolerance in Staphylococci Isolated from Food Handlers and Kitchen Surfaces in Collective Catering Facilities.",
+  "sector": "alimentare",
+  "scale": "regione",
+  "place": "Umbria+Marche (stafilococchi da addetti e superfici di cucina nella ristorazione collettiva, 2021-2025)",
+  "province": "(regione)",
+  "facility": "",
+  "geo_key": "reg",
+  "decision": "include",
+  "reason": "Umbria e Marche nel testo; antibiogramma di Staphylococcus. Non è uno studio di sola resistenza ai biocidi. Numeri aggregati Umbria+Marche, non tassi della sola Umbria.",
+  "fulltext_check": "Testo integrale Europe PMC/PMC letto (PMC13858820, CC BY 4.0): campionamento 2021-2025 nella ristorazione collettiva per utenti fragili in Umbria e Marche. I numeri pubblicati non sono separati tra le due regioni.",
+  "geographic_note": "Numeri aggregati Umbria+Marche, non tassi della sola Umbria: 268 isolati di Staphylococcus (197 dalle mani degli addetti, 71 da superfici di cucina), 12 specie, 97,0% coagulasi-negativi; 70,1% resistenti ad almeno un antibiotico, 10,1% MDR; ridotta sensibilità al benzalconio cloruro nel 34,7% e alla clorexidina nel 20,5%; 44,4% porta geni qacA/B e/o smr (smr associato a tolleranza al benzalconio; presenza di geni di tolleranza associata a resistenza alla gentamicina). Licenza CC BY.",
+  "pmid_verified": "si",
+  "doi_verified": "si (PubMed esummary e Crossref 2026-12-20)"
+ },
+ {
   "pmid": "28194914",
   "doi": "10.1111/jam.13419",
   "year": "2017",
