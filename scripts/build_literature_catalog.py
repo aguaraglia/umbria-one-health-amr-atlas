@@ -44,7 +44,10 @@ out = {"schema_version": "1.0", "edition": "umbria_amr_atlas",
                           "Aggiornamento 2026-12-11: PMID 43106727 (Massacci FR et al., CC BY 4.0) entra solo come "
                           "conteggio di isolati. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). "
                           "La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella "
-                          "Data Availability; 14 isolati italiani non hanno regione dichiarata."),
+                          "Data Availability; 14 isolati italiani non hanno regione dichiarata. "
+                          "Aggiornamento 2026-12-20: PMID 43177611 (Primavilla S et al., Foods, CC BY) entra come "
+                          "studio alimentare a scala regionale. I numeri pubblicati sono aggregati Umbria+Marche "
+                          "e non sono tassi della sola Umbria."),
        "records": records}
 (ROOT / "public/data/literature-catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 print(len(records))
